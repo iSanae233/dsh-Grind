@@ -1,0 +1,1 @@
+DSH-Grind 单门课预览截图（裁剪到课程卡片及下方表单）。封面为项目二次创作，原角色「溟月」来自上善无形，鲸鱼娘设计来自 ZipZipPipe，插画未修改。https://creativecommons.org/licenses/by-nc-sa/4.0/ https://github.com/SenmuuuuW/dsh-Grind/tree/71d59cd/src/client/ui/art
